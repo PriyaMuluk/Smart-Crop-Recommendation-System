@@ -1,0 +1,6 @@
+SOIL TEST REPORT
+
+pH: 9.5
+Available N: 150 kg/ha
+Available P: 42 kg/ha
+Available K: 63 kg/ha

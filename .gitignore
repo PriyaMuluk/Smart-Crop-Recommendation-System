@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Flask
+instance/
+.env
+venv/
+*.sqlite3
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# System
+.DS_Store
+Thumbs.db
+
+# PDFs and temp files
+*.pdf
+*.log
+*.csv
+
+# Model Artifacts
+data/*.pkl

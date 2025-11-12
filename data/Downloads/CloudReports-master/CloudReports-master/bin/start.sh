@@ -1,1 +1,0 @@
-java -jar `pwd`/target/CloudReports.jar

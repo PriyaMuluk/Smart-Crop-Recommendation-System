@@ -1,28 +1,28 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pkl
-
-# Flask
-instance/
-.env
+# Virtual environments
 venv/
-*.sqlite3
+__pycache__/
 
-# VSCode
-.vscode/
-*.code-workspace
-
-# System
-.DS_Store
-Thumbs.db
-
-# PDFs and temp files
+# Large binary or temp files
+*.exe
+*.zip
+*.msi
+*.rar
+*.7z
+*.jpg
+*.jpeg
+*.png
 *.pdf
-*.log
-*.csv
 
-# Model Artifacts
+# Data or model dumps (keep small ones only)
+data/Downloads/
+data/*.csv
 data/*.pkl
+*.log
+*.db
+*.sqlite
+
+# IDE / OS files
+.vscode/
+.idea/
+*.DS_Store
+desktop.ini
